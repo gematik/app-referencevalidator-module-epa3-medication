@@ -1,0 +1,23 @@
+{
+  "resourceType": "Parameters",
+  "id": "gen1",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/epa-medication/StructureDefinition/epa-op-cancel-prescription-erp-input-parameters"
+    ]
+  },
+  "implicitRules": "http://hl7.org/fhir/reference",
+  "parameter": [
+    {
+      "name": "Fantastic Giraffe"
+    },
+    {
+      "name": "rxPrescription",
+      "part": [
+        {
+          "name": "Inventive Mouse"
+        }
+      ]
+    }
+  ]
+}

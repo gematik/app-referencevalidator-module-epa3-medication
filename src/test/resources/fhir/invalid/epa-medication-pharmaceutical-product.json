@@ -1,0 +1,161 @@
+{
+  "resourceType": "Medication",
+  "id": "gen1",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/epa-medication/StructureDefinition/epa-medication-pharmaceutical-product"
+    ]
+  },
+  "implicitRules": "http://hl7.org/fhir/reference",
+  "extension": [
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/rx-prescription-process-identifier-extension"
+    },
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/medication-id-vaccine-extension",
+      "valueBoolean": false
+    },
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/drug-category-extension",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/reference",
+        "version": "Fast Badger",
+        "display": "Energetic Cat",
+        "userSelected": false
+      }
+    },
+    {
+      "url": "http://fhir.de/StructureDefinition/normgroesse"
+    },
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/medication-formulation-packaging-extension",
+      "valueString": "Slow Giraffe"
+    },
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/medication-manufacturing-instructions-extension",
+      "valueString": "Energetic Zebra"
+    },
+    {
+      "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/epa-medication-type-extension",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/reference",
+        "version": "Crazy Dog",
+        "display": "Energetic Dog",
+        "userSelected": false
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "type": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/reference",
+            "version": "Fantastic Zebra",
+            "display": "Slow Giraffe",
+            "userSelected": false
+          }
+        ],
+        "text": "Inventive Giraffe"
+      },
+      "system": "http://www.acme.com/identifiers/patient",
+      "value": "123456",
+      "period": {
+        "start": "1970-11-22",
+        "end": "2005-12-19"
+      }
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/reference",
+        "version": "Fast Zebra",
+        "display": "Energetic Cat",
+        "userSelected": false
+      }
+    ],
+    "text": "Inventive Zebra"
+  },
+  "manufacturer": {
+    "reference": "Slow Dog",
+    "type": "http://hl7.org/fhir/reference",
+    "identifier": {
+      "type": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/reference",
+            "version": "Hilarious Giraffe",
+            "display": "Hilarious Badger",
+            "userSelected": false
+          }
+        ],
+        "text": "Fantastic Dog"
+      },
+      "system": "http://www.acme.com/identifiers/patient",
+      "value": "123456",
+      "period": {
+        "start": "1958-03-21",
+        "end": "1964-08-09"
+      }
+    },
+    "display": "Slow Badger"
+  },
+  "form": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/reference",
+        "version": "Fast Badger",
+        "display": "Fantastic Elephant",
+        "userSelected": false
+      }
+    ],
+    "text": "Slow Elephant"
+  },
+  "amount": {
+    "numerator": {
+      "unit": "Fast Elephant",
+      "system": "http://hl7.org/fhir/reference"
+    },
+    "denominator": {
+      "unit": "Fantastic Elephant",
+      "system": "http://hl7.org/fhir/reference"
+    }
+  },
+  "ingredient": [
+    {
+      "extension": [
+        {
+          "url": "https://gematik.de/fhir/epa-medication/StructureDefinition/medication-ingredient-darreichungsform-extension",
+          "valueString": "Hilarious Dog"
+        }
+      ],
+      "itemCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/reference",
+            "version": "Energetic Mouse",
+            "display": "Fantastic Giraffe",
+            "userSelected": false
+          }
+        ],
+        "text": "Fantastic Badger"
+      },
+      "isActive": false,
+      "strength": {
+        "numerator": {
+          "unit": "Fantastic Giraffe",
+          "system": "http://hl7.org/fhir/reference"
+        },
+        "denominator": {
+          "unit": "Fast Zebra",
+          "system": "http://hl7.org/fhir/reference"
+        }
+      }
+    }
+  ],
+  "batch": {
+    "lotNumber": "Fantastic Giraffe",
+    "expirationDate": "1996-04-21"
+  }
+}

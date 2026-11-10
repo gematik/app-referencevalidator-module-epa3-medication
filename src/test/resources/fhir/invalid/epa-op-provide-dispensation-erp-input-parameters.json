@@ -1,0 +1,26 @@
+{
+  "resourceType": "Parameters",
+  "id": "gen1",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/epa-medication/StructureDefinition/epa-op-provide-dispensation-erp-input-parameters"
+    ]
+  },
+  "implicitRules": "http://hl7.org/fhir/reference",
+  "parameter": [
+    {
+      "name": "Fantastic Giraffe"
+    },
+    {
+      "name": "rxDispensation",
+      "part": [
+        {
+          "name": "Inventive Mouse"
+        },
+        {
+          "name": "Fast Dog"
+        }
+      ]
+    }
+  ]
+}
